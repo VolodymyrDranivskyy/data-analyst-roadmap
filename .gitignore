@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and local environment variables
+.env
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Local databases and large raw datasets
+*.db
+*.sqlite3
+data/raw/
