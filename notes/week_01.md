@@ -8,3 +8,4 @@
 - **Git:** *(`git version 2.56.1.windows.1`)*
 - **Редактор:** VS Code
 - **GitHub:** https://github.com/volodymyr-dranivskyy
+старий git
